@@ -39,7 +39,7 @@ export default function SearchInput({
 
     return (
         <View className="flex-row items-center bg-white rounded-full px-4 py-2 shadow-md min-h-14">
-            <AntDesign name="search1" size={20} color="#aaa" />
+            <AntDesign name="search" size={20} color="#aaa" />
             <TextInput
                 placeholder="Search here"
                 placeholderTextColor="#aaa"
